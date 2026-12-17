@@ -11,6 +11,7 @@ const SECTIONS = [
   { label: 'Vice Presidents', key: 'vp',        arrows: false },
   { label: 'Technical Team',  key: 'technical',  arrows: true  },
   { label: 'Strategic Team',  key: 'strategic',  arrows: true  },
+  { label: 'Advisors',        key: 'advisors',   arrows: false },
 ]
 
 function MemberCard({ member, onClick }: { member: Member; onClick: () => void }) {
@@ -53,14 +54,13 @@ export default function TeamSection() {
     const president = unique(all.filter(m => m.position === 'President'))
 
     const vp = unique(all.filter(m =>
-      m.position.startsWith('VP of') || m.id === 'cos-001' || m.id === 'vp-tech-001'
+      m.position.startsWith('VP of')
     ))
 
     const leadership = unique(all.filter(m =>
       m.categories.includes('Leadership') &&
       m.position !== 'President' &&
-      !m.position.startsWith('VP of') &&
-      m.id !== 'cos-001'
+      !m.position.startsWith('VP of')
     ))
 
     const strategic = unique(all.filter(m =>
@@ -70,13 +70,14 @@ export default function TeamSection() {
 
     const technical = unique(all.filter(m =>
       m.categories.includes('Technical Team') &&
-      !m.position.startsWith('VP of') &&
-      m.id !== 'vp-tech-001'
+      !m.position.startsWith('VP of')
     ))
+
+    const advisors = unique(all.filter(m => m.categories.includes('Advisors')))
 
     return {
       president,
-      groups: { vp, leadership, strategic, technical }
+      groups: { vp, leadership, strategic, technical, advisors }
     }
   }, [])
 

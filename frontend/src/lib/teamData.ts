@@ -10,6 +10,7 @@ export interface Member {
   connections?: string[] // IDs of connected members for network visualization
   email?: string // Optional email address
   linkedInUrl?: string // Optional LinkedIn profile URL
+  previousRole?: string // Advisors only: the role they held before becoming an advisor
 }
 
 export interface TeamCategory {
@@ -23,51 +24,41 @@ export interface TeamCategory {
 const allTeamMembers: Member[] = [
   // Leadership - President & COS
   {
-    id: 'pres-001',
+    id: 'advisor-001',
     name: 'Meet Patadia',
-    position: 'President',
-    roleDescription: 'Leads BYTE\'s vision and overall direction, fostering a thriving tech community at TMU while ensuring our organization delivers impactful experiences for all members.',
+    position: 'Advisor',
+    roleDescription: 'Led BYTE as President, setting its vision and direction and growing a thriving tech community at TMU. Now guides the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Meet_Patadia.jpg',
-    rank: 100,
-    categories: ['Leadership'],
+    rank: 90,
+    categories: ['Advisors'],
+    previousRole: 'President',
     connections: ['cos-001', 'head-strat-001', 'head-tech-001', 'vp-tech-001', 'vp-events-001', 'vp-community-001', 'vp-marketing-001'],
     email: 'mpatadia@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/meet-patadia-958729282/'
   },
-  {
-    id: 'cos-001',
-    name: 'Pearl Ved',
-    position: 'Chief of Staff',
-    roleDescription: 'Coordinates cross-team initiatives and ensures seamless operations across BYTE, bridging leadership with all departments to keep our organization running smoothly.',
-    profilePicUrl: '/images/BYTE Website - Member Photos/strategy_image_default.jpg',
-    rank: 95,
-    categories: ['Leadership'],
-    connections: ['pres-001', 'head-tech-001', 'head-strat-001'],
-    email: 'pearl.ved@torontomu.ca',
-    linkedInUrl: 'https://www.linkedin.com/in/pearlved/'
-  },
 
   // Heads - In both Leadership and their respective teams
   {
-    id: 'pres-002',
+    id: 'advisor-002',
     name: 'Yeji Lee',
-    position: 'President',
-    roleDescription: 'Co-leads BYTE\'s vision and overall direction alongside Meet, fostering a thriving tech community at TMU while ensuring our organization delivers impactful experiences for all members.',
+    position: 'Advisor',
+    roleDescription: 'Co-led BYTE as President alongside Meet, steering the club\'s direction and the experiences it delivered for members. Now supports the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Yeji_Lee.jpeg',
-    rank: 85,
-    categories: ['Leadership', 'Strategic Team'],
+    rank: 90,
+    categories: ['Advisors'],
+    previousRole: 'President',
     connections: ['pres-001', 'cos-001', 'vp-events-001', 'vp-community-001', 'vp-marketing-001'],
     email: 'yeji1.lee@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/yeji-lee3/'
   },
   {
-    id: 'head-tech-001',
+    id: 'pres-001',
     name: 'Hetvi Modi',
-    position: 'Chief of Technology',
-    roleDescription: 'Drives BYTE\'s technical vision, leading engineering teams across frontend, backend, and AI/ML to build innovative projects that advance our members\' skills.',
+    position: 'President',
+    roleDescription: 'Leads BYTE\'s vision and overall direction, fostering a thriving tech community at TMU while ensuring our organization delivers impactful experiences for all members.',
     profilePicUrl: '/images/BYTE Website - Member Photos/technology_image_default.jpg',
-    rank: 85,
-    categories: ['Leadership', 'Technical Team'],
+    rank: 100,
+    categories: ['Leadership'],
     connections: ['pres-001', 'cos-001', 'vp-tech-001', 'proj-exp-lead-001'],
     email: 'hetvi.modi@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/hetvi-m-3a670025b/'
@@ -77,11 +68,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-events-001',
     name: 'Arshiya Das',
-    position: 'VP of Events',
-    roleDescription: 'Plans and executes BYTE\'s signature events, from workshops to networking nights, creating memorable experiences that bring the TMU tech community together.',
+    position: 'Advisor',
+    roleDescription: 'Planned and ran BYTE\'s signature events as VP of Events, bringing the TMU tech community together. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Arshiya_Das.jpeg',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Events',
     connections: ['pres-001', 'head-strat-001', 'events-assoc-002', 'events-assoc-004', 'events-assoc-005', 'events-assoc-006'],
     email: 'arshiya.das@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/arshiya-das-b97209331/'
@@ -89,11 +81,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-finance-001',
     name: 'Vashisht Pawa',
-    position: 'VP of Finance',
-    roleDescription: 'Manages BYTE\'s budget and financial strategy, ensuring resources are allocated effectively to support our events, projects, and growth initiatives.',
+    position: 'Advisor',
+    roleDescription: 'Managed BYTE\'s budget and financial strategy as VP of Finance, keeping resources aligned with our events, projects, and growth. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/vashisht_pawa.png',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Finance',
     connections: ['pres-001', 'head-strat-001', 'finance-assoc-001', 'finance-assoc-002', 'finance-assoc-003'],
     email: 'vpawa@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/vpawa/'
@@ -101,11 +94,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-operations-001',
     name: 'Parth Pawa',
-    position: 'VP of Operations',
-    roleDescription: 'Ensures BYTE runs like a well-oiled machine, managing logistics, internal processes, and team coordination to support all our initiatives.',
+    position: 'Advisor',
+    roleDescription: 'Kept BYTE running smoothly as VP of Operations, managing logistics, internal processes, and team coordination. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Parth Pawa_7.JPG',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Operations',
     connections: ['pres-001', 'head-strat-001', 'operations-assoc-002', 'operations-assoc-003', 'operations-assoc-004'],
     email: 'parth.pawa@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/parth-pawa-7ab14a222/'
@@ -113,11 +107,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-growth-001',
     name: 'Areej Ubaid',
-    position: 'Chief of Strategy',
-    roleDescription: 'Oversees BYTE\'s strategic initiatives including events, marketing, growth, and operations, ensuring our non-technical teams work in harmony to amplify our impact.',
+    position: 'Advisor',
+    roleDescription: 'Oversaw BYTE\'s strategic initiatives across events, marketing, growth, and operations as Chief of Strategy. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/areej_ubaid.png',
     rank: 85,
-    categories: ['Leadership', 'Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'Chief of Strategy',
     connections: ['pres-001', 'head-strat-001', 'growth-assoc-001', 'growth-assoc-002', 'community-assoc-001'],
     email: 'areej.ubaid@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/areej-ubaid/'
@@ -125,11 +120,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-marketing-001',
     name: 'Naetri Niranjan',
-    position: 'VP of Marketing',
-    roleDescription: 'Shapes BYTE\'s brand and voice, crafting compelling content and campaigns that showcase our events, projects, and community across all platforms.',
+    position: 'Advisor',
+    roleDescription: 'Shaped BYTE\'s brand and voice as VP of Marketing, crafting content and campaigns across all platforms. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Naetri_Niranjan.png',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Marketing',
     connections: ['pres-001', 'head-strat-001', 'marketing-assoc-001', 'marketing-assoc-005', 'social-media-mgr-001', 'photographer-001', 'graphic-designer-001'],
     email: 'naetri.niranjan@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/naetri-niranjan/'
@@ -137,11 +133,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-tech-001',
     name: 'Jacob Mobin',
-    position: 'Principal Engineer',
-    roleDescription: 'Provides senior technical leadership across BYTE\'s engineering teams, guiding architecture decisions and mentoring engineers on cutting-edge projects.',
+    position: 'Advisor',
+    roleDescription: 'Provided senior technical leadership as Principal Engineer, guiding architecture decisions and mentoring engineers on BYTE\'s projects. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/technology_image_default.jpg',
     rank: 80,
-    categories: ['Technical Team'],
+    categories: ['Advisors'],
+    previousRole: 'Principal Engineer',
     connections: ['pres-001', 'head-tech-001', 'dir-frontend-001', 'dir-ai-001', 'dir-backend-001'],
     email: 'jacob.mobin@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/jacob-mobin/'
@@ -163,11 +160,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'events-assoc-002',
     name: 'Areej Tariq',
-    position: 'VP of Events',
-    roleDescription: 'Co-leads BYTE\'s signature events alongside Arshiya, from workshops to networking nights, creating memorable experiences that bring the TMU tech community together.',
+    position: 'Advisor',
+    roleDescription: 'Co-led BYTE\'s signature events as VP of Events, from workshops to networking nights. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Areej_Tariq.jpg',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Events',
     connections: ['vp-events-001'],
     email: 'areej1.tariq@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/-areejtariq-/'
@@ -198,12 +196,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'finance-assoc-001',
     name: 'Umar Muhammad',
-    position: 'Finance Associate',
-    roleDescription: 'Supports BYTE\'s financial operations, assisting with budgeting, expense tracking, and ensuring our resources are used effectively.',
+    position: 'VP of Finance',
+    roleDescription: 'Manages BYTE\'s budget and financial strategy, ensuring resources are allocated effectively to support our events, projects, and growth initiatives.',
     profilePicUrl: '/images/BYTE Website - Member Photos/umar_muhammad.jpeg',
-    rank: 60,
+    rank: 80,
     categories: ['Strategic Team'],
-    connections: ['vp-finance-001'],
+    connections: ['pres-001'],
     email: 'u1muhammad@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/umarmoe/'
   },
@@ -246,23 +244,24 @@ const allTeamMembers: Member[] = [
   {
     id: 'digital-media-mgr-001',
     name: 'Karunya Purohit',
-    position: 'Digital Media Manager',
-    roleDescription: 'Manages BYTE\'s digital media presence, creating and curating content across social platforms to engage the TMU tech community and showcase our initiatives.',
+    position: 'VP of Marketing',
+    roleDescription: 'Shapes BYTE\'s brand and voice, crafting compelling content and campaigns that showcase our events, projects, and community across all platforms.',
     profilePicUrl: '/images/BYTE Website - Member Photos/karunya.jpg',
     rank: 80,
     categories: ['Strategic Team'],
-    connections: ['vp-marketing-001'],
+    connections: ['pres-001'],
     email: 'karunya.purohit@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/karunya-purohit-288540328/'
   },
   {
     id: 'hr-mgr-001',
     name: 'Chris Ahn',
-    position: 'HR Manager',
-    roleDescription: 'Oversees BYTE\'s human resources and team culture, managing recruitment, member relations, and fostering a positive environment for all team members.',
+    position: 'Advisor',
+    roleDescription: 'Oversaw BYTE\'s human resources and team culture as HR Manager, managing recruitment and member relations. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Chris_Ahn.jpg',
     rank: 80,
-    categories: ['Strategic Team'],
+    categories: ['Advisors'],
+    previousRole: 'HR Manager',
     connections: ['vp-operations-001'],
     email: 'christopher.ahn@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/chris-ahn1/'
@@ -272,11 +271,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'proj-exp-lead-001',
     name: 'Rayan Roshan',
-    position: 'VP of Technology',
-    roleDescription: 'Leads BYTE\'s engineering efforts, guiding technical teams to build cutting-edge projects while fostering a culture of innovation and continuous learning.',
+    position: 'Advisor',
+    roleDescription: 'Led BYTE\'s engineering efforts as VP of Technology, guiding technical teams to build cutting-edge projects. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Rayan_Roshan.jpg',
     rank: 80,
-    categories: ['Technical Team'],
+    categories: ['Advisors'],
+    previousRole: 'VP of Technology',
     connections: ['head-tech-001', 'vp-tech-001'],
     email: 'rayan.roshan@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/rayan-roshan/'
@@ -284,26 +284,15 @@ const allTeamMembers: Member[] = [
   {
     id: 'dir-frontend-001',
     name: 'Johan Philip',
-    position: 'Director of Frontend Engineering',
-    roleDescription: 'Leads BYTE\'s frontend development, crafting beautiful user interfaces and mentoring team members in modern web technologies.',
+    position: 'Advisor',
+    roleDescription: 'Led BYTE\'s frontend development as Director of Frontend Engineering, building polished interfaces and mentoring engineers in modern web technologies. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/johan_philip.jpg',
     rank: 70,
-    categories: ['Technical Team'],
+    categories: ['Advisors'],
+    previousRole: 'Director of Frontend Engineering',
     connections: ['dir-frontend-001'],
     email: 'johan.philip@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/johanbphilip/'
-  },
-  {
-    id: 'frontend-eng-001',
-    name: 'Ethan Cha',
-    position: 'Frontend Engineer',
-    roleDescription: 'Builds responsive and interactive web experiences for BYTE\'s projects, turning designs into polished, user-friendly interfaces.',
-    profilePicUrl: '/images/BYTE Website - Member Photos/ethan_cha.png',
-    rank: 50,
-    categories: ['Technical Team'],
-    connections: ['dir-frontend-001'],
-    email: 'e1cha@torontomu.ca',
-    linkedInUrl: 'https://www.linkedin.com/in/ethan-cha-5692b8372/'
   },
   {
     id: 'frontend-eng-003',
@@ -320,26 +309,15 @@ const allTeamMembers: Member[] = [
   {
     id: 'dir-aiml-001',
     name: 'Nancy Maliackel',
-    position: 'Director of AI/ML Engineering',
-    roleDescription: 'Leads BYTE\'s AI and machine learning initiatives, exploring cutting-edge technologies and guiding projects that push the boundaries of innovation.',
+    position: 'Advisor',
+    roleDescription: 'Led BYTE\'s AI and machine learning initiatives as Director of AI/ML Engineering, guiding projects that push the boundaries of innovation. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/technology_image_default.jpg',
     rank: 70,
-    categories: ['Technical Team'],
+    categories: ['Advisors'],
+    previousRole: 'Director of AI/ML Engineering',
     connections: ['dir-ai-001'],
     email: 'nancy.maliackel@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/nancy-maliackel/'
-  },
-  {
-    id: 'aiml-eng-001',
-    name: 'Akbar Ali',
-    position: 'AI/ML Engineer',
-    roleDescription: 'Develops machine learning models and AI solutions for BYTE\'s projects, applying data science techniques to solve real-world problems.',
-    profilePicUrl: '/images/BYTE Website - Member Photos/technology_image_default.jpg',
-    rank: 50,
-    categories: ['Technical Team'],
-    connections: ['dir-ai-001'],
-    email: 'akbar.ali@torontomu.ca',
-    linkedInUrl: 'https://www.linkedin.com/in/akbar-ali06/'
   },
   {
     id: 'backend-eng-001',
@@ -368,11 +346,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'backend-eng-002',
     name: 'Elena Kim',
-    position: 'Director of Backend Engineering',
-    roleDescription: 'Leads BYTE\'s backend development, building robust server-side systems and APIs while mentoring engineers to ensure our applications are fast, secure, and scalable.',
+    position: 'Advisor',
+    roleDescription: 'Led BYTE\'s backend development as Director of Backend Engineering, building robust server-side systems and mentoring engineers. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/elena_kim.JPG',
     rank: 70,
-    categories: ['Technical Team'],
+    categories: ['Advisors'],
+    previousRole: 'Director of Backend Engineering',
     connections: ['dir-backend-001'],
     email: 'e15kim@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/elenanakim/'
@@ -430,11 +409,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'exec-admin-001',
     name: 'Minnah Hussain',
-    position: 'Executive Administrator',
-    roleDescription: 'Supports BYTE\'s leadership team with administrative coordination, keeping executive operations organized and running smoothly.',
+    position: 'Advisor',
+    roleDescription: 'Supported BYTE\'s leadership team as Executive Administrator, keeping executive operations organized and running smoothly. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/strategy_image_default.jpg',
     rank: 85,
-    categories: ['Leadership'],
+    categories: ['Advisors'],
+    previousRole: 'Executive Administrator',
     connections: ['pres-001', 'cos-001'],
     email: 'minnah.hussain@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/minnah-hussain/'
@@ -454,12 +434,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'frontend-eng-004',
     name: 'Rhea Braich',
-    position: 'Frontend Engineer',
-    roleDescription: 'Builds responsive and interactive web experiences for BYTE\'s projects, turning designs into polished, user-friendly interfaces.',
+    position: 'Director of AI/ML Engineering',
+    roleDescription: 'Leads BYTE\'s AI and machine learning initiatives, exploring cutting-edge technologies and guiding projects that push the boundaries of innovation.',
     profilePicUrl: '/images/BYTE Website - Member Photos/technology_image_default.jpg',
-    rank: 50,
+    rank: 70,
     categories: ['Technical Team'],
-    connections: ['dir-frontend-001'],
+    connections: ['pres-001'],
     email: 'rhea.braich@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/rhea-braich06/'
   },
@@ -478,12 +458,12 @@ const allTeamMembers: Member[] = [
   {
     id: 'events-assoc-006',
     name: 'Po Po Thit',
-    position: 'Events Associate',
-    roleDescription: 'Helps bring BYTE\'s events to life, handling logistics and coordination to ensure every workshop, hackathon, and networking session runs seamlessly.',
+    position: 'VP of Events',
+    roleDescription: 'Plans and executes BYTE\'s signature events, from workshops to networking nights, creating memorable experiences that bring the TMU tech community together.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Po_Po_Thit.jpg',
-    rank: 60,
+    rank: 80,
     categories: ['Strategic Team'],
-    connections: ['vp-events-001'],
+    connections: ['pres-001'],
     email: 'pthit@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/popothit/'
   },
@@ -584,14 +564,14 @@ const allTeamMembers: Member[] = [
     linkedInUrl: 'https://www.linkedin.com/in/asal-rajabzadeh-a819202a7'
   },
   {
-    id: 'backend-eng-003',
+    id: 'backend-eng-004',
     name: 'Xena Patel',
-    position: 'Backend Engineer',
-    roleDescription: 'Builds robust server-side systems and APIs for BYTE\'s projects, ensuring our applications are fast, secure, and scalable.',
+    position: 'Director of Backend Engineering',
+    roleDescription: 'Leads BYTE\'s backend development, building robust server-side systems and APIs while mentoring engineers to ensure our applications are fast, secure, and scalable.',
     profilePicUrl: '/images/BYTE Website - Member Photos/xena_patel.jpg',
-    rank: 50,
+    rank: 70,
     categories: ['Technical Team'],
-    connections: ['backend-eng-002'],
+    connections: ['pres-001'],
     email: 'xena.patel@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/xena-patel-b13a0533b'
   },
@@ -630,6 +610,10 @@ export const meetTheTeamData: TeamCategory[] = [
   {
     categoryName: 'Technical Team',
     members: getMembersForCategory('Technical Team')
+  },
+  {
+    categoryName: 'Advisors',
+    members: getMembersForCategory('Advisors')
   }
 ]
 

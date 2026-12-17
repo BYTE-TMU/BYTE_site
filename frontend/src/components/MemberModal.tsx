@@ -49,6 +49,11 @@ export default function MemberModal({ member, onClose }: Props) {
             <p className="font-mono text-xs tracking-widest text-accent uppercase mt-1">
               {member.position}
             </p>
+            {member.previousRole && (
+              <p className="font-mono text-[10px] tracking-widest text-muted uppercase mt-1">
+                Previous role: {member.previousRole}
+              </p>
+            )}
           </div>
         </div>
 

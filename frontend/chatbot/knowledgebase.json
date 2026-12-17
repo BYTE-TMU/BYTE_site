@@ -37,32 +37,32 @@
   {
     "id": "leadership-presidents",
     "page": "/team",
-    "text": "BYTE leadership team — Presidents:\n- Meet Patadia — President\n- Yeji Lee — President\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
-  },
-  {
-    "id": "leadership-chiefs",
-    "page": "/team",
-    "text": "BYTE leadership team — Chiefs and administration:\n- Hetvi Modi — Chief of Technology\n- Areej Ubaid — Chief of Strategy\n- Minnah Hussain — Executive Administrator\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
+    "text": "BYTE leadership team — President:\n- Hetvi Modi — President\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
   },
   {
     "id": "leadership-vps",
     "page": "/team",
-    "text": "BYTE leadership team — Vice Presidents:\n- Pearl Ved — Chief of Staff\n- Arshiya Das — VP of Events\n- Vashisht Pawa — VP of Finance\n- Parth Pawa — VP of Operations\n- Naetri Niranjan — VP of Marketing\n- Areej Tariq — VP of Events\n- Jacob Mobin — Principle Engineer\n- Rayan Roshan — VP of Technology\n- Venujan Suthakaran — VP of Corporate Relations\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
+    "text": "BYTE leadership team — Vice Presidents:\n- Umar Muhammad — VP of Finance\n- Karunya Purohit — VP of Marketing\n- Po Po Thit — VP of Events\n- Venujan Suthakaran — VP of Corporate Relations\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
   },
   {
     "id": "leadership-strategic-managers",
     "page": "/team",
-    "text": "BYTE leadership team — Strategic Team managers:\n- Karunya Purohit — Digital Media Manager\n- Chris Ahn — HR Manager\n- Laboni Saha — Social Media Manager\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
+    "text": "BYTE leadership team — Strategic Team managers:\n- Laboni Saha — Social Media Manager\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
+  },
+  {
+    "id": "leadership-advisors",
+    "page": "/team",
+    "text": "BYTE Advisors (former executives who now advise the leadership team), with their previous roles:\n- Meet Patadia — previously President\n- Yeji Lee — previously President\n- Rayan Roshan — previously VP of Technology\n- Areej Tariq — previously VP of Events\n- Areej Ubaid — previously Chief of Strategy\n- Arshiya Das — previously VP of Events\n- Johan Philip — previously Director of Frontend Engineering\n- Naetri Niranjan — previously VP of Marketing\n- Nancy Maliackel — previously Director of AI/ML Engineering\n- Vashisht Pawa — previously VP of Finance\n- Parth Pawa — previously VP of Operations\n- Elena Kim — previously Director of Backend Engineering\n- Jacob Mobin — previously Principal Engineer\n- Chris Ahn — previously HR Manager\n- Minnah Hussain — previously Executive Administrator\n\nFor contact info for any leadership team member, email byte.tmu@gmail.com and we'll connect you."
   },
   {
     "id": "strategic-team",
     "page": "/team",
-    "text": "BYTE\nStrategic Associates:\nMarketing: Bianca Tetcu (Marketing Associate), Ajmain Hyder (Photographer), Ranjit Khela (Graphic Designer)\nGrowth & Community: Nyra Thakur, Abanshaji Lukose (Growth Associates); Ansugan Subramaniam, Asal Rajabzadeh (Community Associates)\nFinance: Umar Muhammad, Angelina Tibayan, Hasti Inanlooyeganji (Finance Associates)\nOperations: Sarah Khan, Sabesen Pathmanathan, Hussein Barakat (Operations Associates)\nEvents: Ronyth Buenaventura, Evan Roy-DiClemente, Po Po Thit (Events Associates)\nCorporate Relations: Yerin Kim, Aayan Areejo, Aleena Zaidi (Corporate Relations Associates)"
+    "text": "BYTE\nStrategic Associates:\nMarketing: Bianca Tetcu (Marketing Associate), Ajmain Hyder (Photographer), Ranjit Khela (Graphic Designer)\nGrowth & Community: Nyra Thakur, Abanshaji Lukose (Growth Associates); Ansugan Subramaniam, Asal Rajabzadeh (Community Associates)\nFinance: Angelina Tibayan, Hasti Inanlooyeganji (Finance Associates)\nOperations: Sarah Khan, Sabesen Pathmanathan, Hussein Barakat (Operations Associates)\nEvents: Ronyth Buenaventura, Evan Roy-DiClemente (Events Associates)\nCorporate Relations: Yerin Kim, Aayan Areejo, Aleena Zaidi (Corporate Relations Associates)"
   },
   {
     "id": "technical-team",
     "page": "/team",
-    "text": "BYTE technical team:\n\nEngineers:\n- Ethan Cha — Frontend Engineer\n- Stephen Nguyen — Frontend Engineer\n- Rhea Braich — Frontend Engineer\n- Akbar Ali — AI/ML Engineer\n- Shawn Truong — AI/ML Engineer\n- Maha Baig — Backend Engineer\n- Xena Patel — Backend Engineer\n- Elena Kim — Director of Backend Engineer\n- Nancy Maliackel — Director of AI/ML Engineering\n- Johan Philip — Director of Frontend Engineering"
+    "text": "BYTE technical team:\n\nEngineers:\n- Ethan Cha — Frontend Engineer\n- Stephen Nguyen — Frontend Engineer\n- Akbar Ali — AI/ML Engineer\n- Shawn Truong — AI/ML Engineer\n- Maha Baig — Backend Engineer\n- Rhea Braich — Director of AI/ML Engineering\n- Xena Patel — Director of Backend Engineering"
   },
   {
     "id": "cyber-summit-overview",
