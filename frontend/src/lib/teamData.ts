@@ -94,12 +94,11 @@ const allTeamMembers: Member[] = [
   {
     id: 'vp-operations-001',
     name: 'Parth Pawa',
-    position: 'Advisor',
+    position: 'VP of Operations',
     roleDescription: 'Kept BYTE running smoothly as VP of Operations, managing logistics, internal processes, and team coordination. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Parth Pawa_7.JPG',
     rank: 80,
-    categories: ['Advisors'],
-    previousRole: 'VP of Operations',
+    categories: ['Strategic Team'],
     connections: ['pres-001', 'head-strat-001', 'operations-assoc-002', 'operations-assoc-003', 'operations-assoc-004'],
     email: 'parth.pawa@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/parth-pawa-7ab14a222/'
@@ -256,12 +255,11 @@ const allTeamMembers: Member[] = [
   {
     id: 'hr-mgr-001',
     name: 'Chris Ahn',
-    position: 'Advisor',
-    roleDescription: 'Oversaw BYTE\'s human resources and team culture as HR Manager, managing recruitment and member relations. Now advises the current team as an advisor.',
+    position: 'VP of Operations',
+    roleDescription: 'Kept BYTE running smoothly as VP of Operations, managing logistics, internal processes, and team coordination. Now advises the current team as an advisor.',
     profilePicUrl: '/images/BYTE Website - Member Photos/Chris_Ahn.jpg',
     rank: 80,
-    categories: ['Advisors'],
-    previousRole: 'HR Manager',
+    categories: ['Strategic Team'],
     connections: ['vp-operations-001'],
     email: 'christopher.ahn@torontomu.ca',
     linkedInUrl: 'https://www.linkedin.com/in/chris-ahn1/'
